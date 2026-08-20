@@ -1,0 +1,11 @@
+{
+  "name": "Remix Panel de Reparaciones y Servicio Técnico",
+  "description": "Sistema completo de gestión de órdenes de trabajo, presupuestos, clientes, inventario, caja, facturación, cuentas de usuario de técnicos y sincronización multi-dispositivo en la nube vía Google Drive.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
